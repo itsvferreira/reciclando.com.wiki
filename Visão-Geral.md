@@ -1,5 +1,3 @@
-# Visão Geral
-
 O Reciclando.com facilita o descarte correto de resíduos, conectando:
 
 - Doadores que desejam disponibilizar materiais recicláveis.
