@@ -14,8 +14,8 @@ O Reciclando.com resolve isso conectando:
 Tudo centralizado em uma plataforma simples, organizada e acessível.
 
 ## 🧭 Sumário da Wiki
-- [[2. Visão Geral]]
-- [[3. Problema e Proposta]]
-- [[4. Funcionalidades]]
-- [[5. Modelagem Banco de Dados]]
-- [[6. API]]
+- [[1. Visão Geral]]
+- [[2. Problema e Proposta]]
+- [[3. Funcionalidades]]
+- [[4. Modelagem Banco de Dados]]
+- [[5. API]]
