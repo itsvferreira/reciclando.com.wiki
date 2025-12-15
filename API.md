@@ -7,13 +7,28 @@
   </tr>
   <tr>
     <td>GET</td>
-    <td>/api/v1/ads/new</td>
-    <td>Lista anúncios novos</td>
+    <td>/api/v1/ads</td>
+    <td>Lista todos os anúncios.</td>
   </tr>
+  <tr>
+    <td>GET</td>
+    <td>/api/v1/ads?city={city}</td>
+    <td>Lista todos os anúncios por cidade.</td>
+  </tr>
+  <tr>
+    <td>GET</td>
+    <td>/api/v1/ads?category={category}</td>
+    <td>Lista todos os anúncios por categoria.</td>
+  </tr>  
   <tr>
     <td>GET</td>
     <td>/api/v1/ads/{id}</td>
     <td>Obtém um anúncio pelo ID</td>
+  </tr>
+  <tr>
+    <td>PUT</td>
+    <td>/api/v1/ads/new</td>
+    <td>Cria um anúncio</td>
   </tr>
   <tr>
     <td>PUT</td>
@@ -58,6 +73,21 @@
     <td>GET</td>
     <td>/api/v1/recyclers/{id}</td>
     <td>Busca reciclador por ID</td>
+  </tr>
+  <tr>
+    <td>GET</td>
+    <td>/api/v1/recyclers?city={city}</td>
+    <td>Lista todos os recicladores por cidade.</td>
+  </tr>
+  <tr>
+    <td>GET</td>
+    <td>/api/v1/recyclers?category={category}</td>
+    <td>Lista todos os recicladores por categoria.</td>
+  </tr>
+  <tr>
+    <td>GET</td>
+    <td>/api/v1/recyclers?search={search}</td>
+    <td>Lista todos os recicladores por nome.</td>
   </tr>
   <tr>
     <td>PUT</td>
